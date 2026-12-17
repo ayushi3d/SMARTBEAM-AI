@@ -63,87 +63,18 @@ truss_beam_128x64.stl	128 × 64 High-Res SIMP	Lightweight truss beam with intern
 🖼️ Visual Results
 1. Smoothed U-Net Cantilever Assembly (Autodesk Fusion)
 2. High-Resolution 128 × 64 Truss Beam (Autodesk Fusion)
-📂 Repository Layout
-Directory tree
 
-Tree
 
-Code
-
-smart-beam-ai/
-
-Copy path
-
-README.md
-
-Copy path
-
-.gitignore
-
-Copy path
-
-notebooks/
-
-Copy path
-
-smart_beam_ai.ipynb
-Complete Colab pipeline: SIMP FEA, U-Net, OpenCV & STL
-
-Copy path
-
-cad/
-
-Copy path
-
-unet_cantilever_beam_6mm.stl
-Voxel-extruded U-Net baseline mesh
-
-Copy path
-
-unet_cantilever_smooth.stl
-Smoothed cantilever + support bracket assembly
-
-Copy path
-
-truss_beam_128x64.stl
-High-res SIMP lightweight truss mesh
-
-Copy path
-
-assets/
-
-Copy path
-
-fusion_cantilever_assembly.png
-Fusion CAD render of smooth cantilever bracket
-
-Copy path
-
-fusion_truss_beam.png
-Fusion CAD render of 128×64 truss beam
-
-Copy path
 🚀 Quick Start
 Open the Notebook: Launch notebooks/smart_beam_ai.ipynb in Google Colab (T4 GPU recommended).
-
 Generate Dataset & Train: Run the SIMP solver cells to generate physics-encoded training pairs and train the 2D U-Net surrogate.
-
 Export .STL Geometry: Run the OpenCV + Earcut post-processing cells to export watertight 128 × 64 × 6 mm .STL files.
-
 Inspect in CAD: Open any .STL file from cad/ in Autodesk Fusion (Units: mm) for solid conversion, fillets, or structural simulation.
 
 📚 Academic References
 Bendsøe, M. P., & Sigmund, O. (2003). Topology Optimization: Theory, Methods, and Applications. Springer.
-
 Sigmund, O. (2001). A 99 line topology optimization code written in Matlab. Structural and Multidisciplinary Optimization, 21(2), 120–127.
-
 Ronneberger, O., Fischer, P., & Brox, T. (2015). U-Net: Convolutional Networks for Biomedical Image Segmentation. MICCAI 2015, 234–241.
-
 Sosnovik, I., & Oseledets, I. (2019). Neural networks for topology optimization. Russian Journal of Numerical Analysis and Mathematical Modelling, 34(4), 215–223.
-
 Nie, Z., Lin, T., Jiang, H., & Kara, L. B. (2021). TopologyGAN: Topology Optimization Using Generative Adversarial Networks Based on Physical Fields Over the Initial Domain. Journal of Mechanical Design, 143(3), 031715.
 
-
----
-
-Ab ye dekho—**badges, summary table, clean ASCII flow diagram, interactive `.STL` guide, aur Fusion screenshots** ke saath ekdam modern open-source engineering repo jaisa lag raha hai! Isko `README.md` mein daal kar push karo aur batana kaisa laga!
