@@ -53,6 +53,22 @@
   ┌───────────────────────────┐
   │ 5. Autodesk Fusion CAD    │ ──► Solid Modeling, Mounting Plate Assembly & Fillets
   └───────────────────────────┘
+
+## Repository Layout
+
+```text
+smart-beam-ai/
+├── README.md
+├── .gitignore
+├── notebooks/
+│   └── smart_beam_ai.ipynb
+├── cad/
+│   ├── unet_cantilever_beam_6mm.stl
+│   ├── unet_cantilever_smooth.stl
+│   └── truss_beam_128x64.stl
+└── assets/
+    ├── fusion_cantilever_assembly.png
+    └── fusion_truss_beam.png
 🧩 3D .STL CAD Showcase (cad/)
 Click any .STL file inside the cad/ folder to interactively rotate and inspect the 3D mesh directly on GitHub:
 
