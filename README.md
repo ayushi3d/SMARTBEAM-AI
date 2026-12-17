@@ -26,7 +26,6 @@
 
 ## 🔄 How It Works
 
-```text
   [ Load & Boundary Conditions ]
                 │
                 ▼
@@ -56,7 +55,6 @@
 
 ## Repository Layout
 
-```text
 smart-beam-ai/
 ├── README.md
 ├── .gitignore
@@ -69,6 +67,8 @@ smart-beam-ai/
 └── assets/
     ├── fusion_cantilever_assembly.png
     └── fusion_truss_beam.png
+
+
 🧩 3D .STL CAD Showcase (cad/)
 Click any .STL file inside the cad/ folder to interactively rotate and inspect the 3D mesh directly on GitHub:
 
